@@ -1,4 +1,10 @@
 # Welcome to the other page!
 
 > [!NOTE]
-> this is a nome
+> this is a note
+
+> [!IMPORTANT]
+> this is important
+
+> [!WARNING]
+> this is a warning
