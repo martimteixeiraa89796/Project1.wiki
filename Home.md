@@ -56,3 +56,16 @@ y = x + 1
 #Oh No!!
 z = y / 0
 ```
+
+---
+
+there are lines in here
+
+---
+
+>The cake is lie!
+>>The cake was a lie!
+
+[back from the inter webs](#wiki-project-1)
+
+[Look another page!](another-page)
